@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самостійна робота - Сас Євгеній</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        h2 {
+            color: #764ba2;
+            margin: 25px 0 15px;
+            padding-left: 10px;
+            border-left: 5px solid #667eea;
+        }
+        h3 {
+            color: #555;
+            margin: 20px 0 10px;
+        }
+        .info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .info p {
+            margin: 8px 0;
+        }
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>САМОСТІЙНА РОБОТА №1</h1>
+
+        <div class="info">
+            <h2>Інформація про студента</h2>
+            <p><strong>ПІБ:</strong> Сас Євгеній Петрович</p>
+            <p><strong>Група:</strong> ІО-31</p>
+            <p><strong>Email:</strong> qwerty2015f5@gmail.com</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/Freazg" target="_blank">@Freazg</a></p>
+        </div>
+
+        <h2>Тема: HTML-документ, теги та атрибути</h2>
+
+        <div class="section">
+            <h3>1. Структура HTML-документу</h3>
+            <p>Базова структура HTML5 документу:</p>
+            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="uk"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Назва сторінки&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    Вміст сторінки
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        </div>
+
+        <div class="section">
+            <h3>2. Основні теги HTML</h3>
+            <ul>
+                <li><code>&lt;h1&gt; - &lt;h6&gt;</code> - заголовки різних рівнів</li>
+                <li><code>&lt;p&gt;</code> - параграф</li>
+                <li><code>&lt;a&gt;</code> - гіперпосилання</li>
+                <li><code>&lt;img&gt;</code> - зображення</li>
+                <li><code>&lt;div&gt;</code> - блоковий контейнер</li>
+                <li><code>&lt;span&gt;</code> - рядковий контейнер</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>3. Теги для роботи з таблицями</h3>
+            <ul>
+                <li><code>&lt;table&gt;</code> - визначає таблицю</li>
+                <li><code>&lt;thead&gt;</code> - заголовок таблиці</li>
+                <li><code>&lt;tbody&gt;</code> - тіло таблиці</li>
+                <li><code>&lt;tr&gt;</code> - рядок таблиці</li>
+                <li><code>&lt;th&gt;</code> - комірка заголовка</li>
+                <li><code>&lt;td&gt;</code> - звичайна комірка</li>
+            </ul>
+            <p><strong>Основні атрибути таблиць:</strong></p>
+            <ul>
+                <li><code>colspan</code> - об'єднання стовпців</li>
+                <li><code>rowspan</code> - об'єднання рядків</li>
+                <li><code>border</code> - товщина рамки</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>4. Теги для роботи зі списками</h3>
+            <ul>
+                <li><code>&lt;ul&gt;</code> - ненумерований (маркірований) список</li>
+                <li><code>&lt;ol&gt;</code> - нумерований список</li>
+                <li><code>&lt;li&gt;</code> - елемент списку</li>
+                <li><code>&lt;dl&gt;</code> - список визначень</li>
+                <li><code>&lt;dt&gt;</code> - термін для визначення</li>
+                <li><code>&lt;dd&gt;</code> - опис терміну</li>
+            </ul>
+            <p><strong>Атрибути списків:</strong></p>
+            <ul>
+                <li><code>type</code> - тип нумерації (1, A, a, I, i)</li>
+                <li><code>start</code> - початкове значення нумерації</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>5. Теги для роботи з формами</h3>
+            <ul>
+                <li><code>&lt;form&gt;</code> - форма</li>
+                <li><code>&lt;input&gt;</code> - поле введення</li>
+                <li><code>&lt;textarea&gt;</code> - багаторядкове текстове поле</li>
+                <li><code>&lt;select&gt;</code> - випадаючий список</li>
+                <li><code>&lt;option&gt;</code> - опція у списку</li>
+                <li><code>&lt;button&gt;</code> - кнопка</li>
+                <li><code>&lt;label&gt;</code> - підпис для елемента форми</li>
+            </ul>
+            <p><strong>Типи input:</strong></p>
+            <ul>
+                <li><code>type="text"</code> - текстове поле</li>
+                <li><code>type="email"</code> - email</li>
+                <li><code>type="password"</code> - пароль</li>
+                <li><code>type="number"</code> - число</li>
+                <li><code>type="date"</code> - дата</li>
+                <li><code>type="radio"</code> - радіокнопка</li>
+                <li><code>type="checkbox"</code> - прапорець</li>
+                <li><code>type="submit"</code> - кнопка відправки</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>6. Теги для роботи з зображеннями</h3>
+            <p><strong>Основний тег:</strong> <code>&lt;img&gt;</code></p>
+            <p><strong>Обов'язкові атрибути:</strong></p>
+            <ul>
+                <li><code>src</code> - шлях до зображення</li>
+                <li><code>alt</code> - альтернативний текст</li>
+            </ul>
+            <p><strong>Додаткові атрибути:</strong></p>
+            <ul>
+                <li><code>width</code> - ширина</li>
+                <li><code>height</code> - висота</li>
+                <li><code>title</code> - спливаюча підказка</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>7. Семантичні теги HTML5</h3>
+            <ul>
+                <li><code>&lt;header&gt;</code> - заголовок сторінки або розділу</li>
+                <li><code>&lt;nav&gt;</code> - навігаційне меню</li>
+                <li><code>&lt;main&gt;</code> - основний вміст</li>
+                <li><code>&lt;article&gt;</code> - стаття</li>
+                <li><code>&lt;section&gt;</code> - розділ</li>
+                <li><code>&lt;aside&gt;</code> - бічна панель</li>
+                <li><code>&lt;footer&gt;</code> - підвал сторінки</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>8. Посилання на репозиторії</h3>
+            <ul>
+                <li><a href="https://github.com/Freazg/IO-31_appWEB-SasYevhenii-FIOT-2025" target="_blank">Основний WEB-застосунок</a></li>
+                <li><a href="https://freazg.github.io/IO-31_appWEB-SasYevhenii-FIOT-2025/" target="_blank">Жива сторінка WEB-застосунку</a></li>
+                <li><a href="https://github.com/Freazg/IO-31_INDEPENDENT-SasYevhenii-FIOT-2025" target="_blank">Репозиторій самостійних робіт</a></li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h2>Висновок</h2>
+            <p>В ході виконання самостійної роботи вивчено основні HTML-теги та їх атрибути, структуру HTML-документу, способи створення таблиць, списків, форм та роботи з зображеннями.</p>
+        </div>
+    </div>
+</body>
+</html>
